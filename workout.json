@@ -249,10 +249,73 @@
           "name": "Backpack Bent-Over Rows",
           "anim": "bent-row",
           "type": "reps",
-          "sets": 4,
+          "sets": 1,
           "reps": 25,
-          "rest": 120,
-          "note": "22 kg backpack"
+          "rest": 0,
+          "note": "22 kg backpack · Set 1 of 4"
+        },
+        {
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 60,
+          "note": "1 kg · Set 1 of 4"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 25,
+          "rest": 0,
+          "note": "22 kg backpack · Set 2 of 4"
+        },
+        {
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 60,
+          "note": "1 kg · Set 2 of 4"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 25,
+          "rest": 0,
+          "note": "22 kg backpack · Set 3 of 4"
+        },
+        {
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 60,
+          "note": "1 kg · Set 3 of 4"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 25,
+          "rest": 0,
+          "note": "22 kg backpack · Set 4 of 4"
+        },
+        {
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 60,
+          "note": "1 kg · Set 4 of 4"
         },
         {
           "name": "One-Arm Backpack Rows",
@@ -271,15 +334,6 @@
           "reps": 22,
           "rest": 60,
           "note": "11 kg backpack"
-        },
-        {
-          "name": "Lying Leg Raises",
-          "anim": "leg-raise",
-          "type": "reps",
-          "sets": 4,
-          "reps": 21,
-          "rest": 60,
-          "note": "1 kg"
         },
         {
           "name": "Superman Hold",
