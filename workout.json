@@ -176,9 +176,9 @@
           "anim": "calf-raise",
           "type": "reps",
           "sets": 5,
-          "reps": 30,
+          "reps": 15,
           "rest": 45,
-          "note": "4 kg"
+          "note": "6 kg"
         }
       ],
       "cooldown": [
@@ -277,7 +277,7 @@
           "anim": "leg-raise",
           "type": "reps",
           "sets": 4,
-          "reps": 19,
+          "reps": 21,
           "rest": 60,
           "note": "1 kg"
         },
@@ -366,7 +366,7 @@
           "anim": "decline-pushup",
           "type": "reps",
           "sets": 4,
-          "reps": 12,
+          "reps": 14,
           "rest": 90,
           "note": "4.5 kg"
         },
@@ -465,7 +465,7 @@
           "anim": "split-squat",
           "type": "reps",
           "sets": 4,
-          "reps": 11,
+          "reps": 12,
           "rest": 90,
           "note": "15 kg · Each leg"
         },
@@ -483,7 +483,7 @@
           "anim": "calf-raise",
           "type": "reps",
           "sets": 5,
-          "reps": 27,
+          "reps": 29,
           "rest": 45,
           "note": "4 kg"
         }
@@ -547,19 +547,163 @@
           "name": "Backpack Bent-Over Rows",
           "anim": "bent-row",
           "type": "reps",
-          "sets": 6,
+          "sets": 1,
           "reps": 23,
-          "rest": 120,
-          "note": "22 kg backpack"
+          "rest": 0,
+          "note": "22 kg backpack · Set 1 of 6"
         },
         {
-          "name": "One-Arm Backpack Rows",
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 19,
+          "rest": 60,
+          "note": "1 kg · Set 1 of 4"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 23,
+          "rest": 0,
+          "note": "22 kg backpack · Set 2 of 6"
+        },
+        {
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 19,
+          "rest": 60,
+          "note": "1 kg · Set 2 of 4"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 23,
+          "rest": 0,
+          "note": "22 kg backpack · Set 3 of 6"
+        },
+        {
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 19,
+          "rest": 60,
+          "note": "1 kg · Set 3 of 4"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 23,
+          "rest": 0,
+          "note": "22 kg backpack · Set 4 of 6"
+        },
+        {
+          "name": "Lying Leg Raises",
+          "anim": "leg-raise",
+          "type": "reps",
+          "sets": 1,
+          "reps": 19,
+          "rest": 60,
+          "note": "1 kg · Set 4 of 4"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 23,
+          "rest": 120,
+          "note": "22 kg backpack · Set 5 of 6"
+        },
+        {
+          "name": "Backpack Bent-Over Rows",
+          "anim": "bent-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 23,
+          "rest": 120,
+          "note": "22 kg backpack · Set 6 of 6"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Left",
           "anim": "one-arm-row",
           "type": "reps",
-          "sets": 4,
+          "sets": 1,
+          "reps": 21,
+          "rest": 0,
+          "note": "15 kg · Set 1 of 4"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Right",
+          "anim": "one-arm-row",
+          "type": "reps",
+          "sets": 1,
           "reps": 21,
           "rest": 90,
-          "note": "15 kg · Each arm"
+          "note": "15 kg · Set 1 of 4"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Left",
+          "anim": "one-arm-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 0,
+          "note": "15 kg · Set 2 of 4"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Right",
+          "anim": "one-arm-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 90,
+          "note": "15 kg · Set 2 of 4"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Left",
+          "anim": "one-arm-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 0,
+          "note": "15 kg · Set 3 of 4"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Right",
+          "anim": "one-arm-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 90,
+          "note": "15 kg · Set 3 of 4"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Left",
+          "anim": "one-arm-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 0,
+          "note": "15 kg · Set 4 of 4"
+        },
+        {
+          "name": "One-Arm Backpack Rows – Right",
+          "anim": "one-arm-row",
+          "type": "reps",
+          "sets": 1,
+          "reps": 21,
+          "rest": 90,
+          "note": "15 kg · Set 4 of 4"
         },
         {
           "name": "Backpack Biceps Curls",
@@ -569,15 +713,6 @@
           "reps": 20,
           "rest": 60,
           "note": "11 kg backpack"
-        },
-        {
-          "name": "Lying Leg Raises",
-          "anim": "leg-raise",
-          "type": "reps",
-          "sets": 4,
-          "reps": 17,
-          "rest": 60,
-          "note": "1 kg"
         },
         {
           "name": "Cycling",
