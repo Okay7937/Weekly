@@ -312,6 +312,32 @@ const ANIMS = {
       <line x1="95" y1="96" x2="110" y2="120" class="sk-skin sk-accent"/>
       <rect x="106" y="118" width="14" height="8" rx="3" fill="rgba(108,99,255,0.4)" stroke="#6c63ff" stroke-width="1.5"/>
     </g>
+  </svg>`,
+
+  /* ── LYING LEG RAISE ── head on the right, legs lift from the floor and lower again */
+  'leg-raise': () => `<svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+    <style>@keyframes lr-up{0%,100%{transform:rotate(0deg)}50%{transform:rotate(78deg)}}.lr-legs{animation:lr-up 2s ease-in-out infinite;transform-origin:62px 106px;}</style>
+    <rect x="12" y="114" width="136" height="6" rx="3" fill="rgba(108,99,255,0.18)" stroke="rgba(108,99,255,0.4)" stroke-width="1"/>
+    <line x1="116" y1="106" x2="62" y2="106" class="sk-skin"/>
+    <circle cx="126" cy="102" r="10" class="sk-skin"/>
+    <line x1="100" y1="106" x2="88" y2="112" class="sk-skin sk-accent"/>
+    <g class="lr-legs">
+      <line x1="62" y1="106" x2="14" y2="106" class="sk-skin"/>
+      <line x1="62" y1="109" x2="16" y2="109" class="sk-skin sk-accent"/>
+    </g>
+  </svg>`,
+
+  /* ── REST ── sleeping figure with floating Zs */
+  'rest': () => `<svg viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+    <style>@keyframes rs-zz{0%{opacity:0;transform:translate(0,0)}50%{opacity:1}100%{opacity:0;transform:translate(12px,-18px)}}.z1{animation:rs-zz 1.8s 0s infinite;}.z2{animation:rs-zz 1.8s 0.6s infinite;}.z3{animation:rs-zz 1.8s 1.2s infinite;}</style>
+    <rect x="20" y="112" width="120" height="8" rx="4" fill="rgba(108,99,255,0.2)" stroke="rgba(108,99,255,0.4)" stroke-width="1.5"/>
+    <line x1="28" y1="108" x2="120" y2="108" class="sk-skin"/>
+    <circle cx="130" cy="104" r="10" class="sk-skin"/>
+    <line x1="50" y1="108" x2="46" y2="116" class="sk-skin sk-accent"/>
+    <line x1="70" y1="108" x2="66" y2="116" class="sk-skin sk-accent"/>
+    <text x="95" y="92" font-size="14" font-weight="900" fill="#a78bfa" class="z1">Z</text>
+    <text x="108" y="78" font-size="11" font-weight="900" fill="#6c63ff" class="z2">Z</text>
+    <text x="118" y="65" font-size="9" font-weight="900" fill="#a78bfa" class="z3">Z</text>
   </svg>`
 };
 
@@ -588,7 +614,10 @@ function renderWorkout() {
 
   /* For "Max reps" exercises show MAX instead of number */
   const isMax = ex.reps === 0;
-  document.getElementById('set-indicator').textContent=ex.sets>1?`Set ${session.setIndex+1} of ${ex.sets}`:'';
+  /* Steps inside a multi-round block (e.g. Row + Leg Raise) carry their own round number */
+  document.getElementById('set-indicator').textContent = ex.rounds
+    ? `${ex.roundLabel||'Round'} ${ex.round} of ${ex.rounds}`
+    : (ex.sets>1 ? `Set ${session.setIndex+1} of ${ex.sets}` : '');
   renderSetDots(ex);
 
   const repsDisplay=document.getElementById('reps-display'), timerDisplay=document.getElementById('timer-display');
@@ -631,11 +660,14 @@ function renderWorkout() {
 
 function renderSetDots(ex) {
   const c=document.getElementById('set-dots'); if(!c) return; c.innerHTML='';
-  if(ex.sets<=1) return;
-  for(let i=0;i<ex.sets;i++){
+  /* Multi-round steps: dots show the ROUND (1 2 3 4). Normal exercises: dots show the SET. */
+  const total   = ex.rounds || ex.sets;
+  const current = ex.rounds ? ex.round-1 : session.setIndex;
+  if(total<=1) return;
+  for(let i=0;i<total;i++){
     const d=document.createElement('div'); d.className='set-dot';
-    if(i<session.setIndex) d.classList.add('done');
-    else if(i===session.setIndex) d.classList.add('active');
+    if(i<current) d.classList.add('done');
+    else if(i===current) d.classList.add('active');
     d.textContent=i+1; c.appendChild(d);
   }
 }
